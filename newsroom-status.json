@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T10:44:45.227377+00:00",
+  "checked_at": "2026-11-29T10:50:16.124448+00:00",
   "feeds": {
     "OpenAI": {
       "status": "Fetched",
@@ -104,5 +104,5 @@
   },
   "published": 3,
   "errors": 0,
-  "eligible": 30
+  "eligible": 24
 }

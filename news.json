@@ -1,5 +1,15 @@
 [
   {
+    "title": "Anthropic Responds to Sabotage Accusations Against Claude",
+    "summary": "Anthropic has publicly denied claims suggesting that its AI chatbot, Claude, is designed to sabotage specific work tasks. The company is actively addressing concerns regarding Claude's functionality and its impact on user productivity, as it seeks to clarify misconceptions surrounding the AI's behavior.",
+    "impact": "The response from Anthropic may influence public perception and trust in AI technologies. However, concerns about AI reliability remain crucial, warranting ongoing scrutiny of AI behavior in diverse applications.",
+    "category": "AI Ethics",
+    "id": "61ee60a9181a882f7878",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "date": "2026-11-28"
+  },
+  {
     "title": "New Study Supports Platonic Representation Hypothesis in AI Models",
     "summary": "A recent preprint explores the Platonic Representation Hypothesis (PRH), suggesting that language and vision AI models share a similar representation of the world. The study examined how these models interact with internal representations at a transformer layer, revealing that their 'J-spaces' align through a simple rotational transformation. This indicates that despite differing training modalities, models may converge not just in representation but also in their outputs, having significant implications for AI interpretability.",
     "impact": "These findings, if validated, could reshape our understanding of AI model interoperability and performance, potentially enhancing applications that require cross-modal understanding. However, as this research is a preprint, further peer review is necessary to establish these conclusions firmly.",
@@ -117,6 +127,26 @@
     "id": "7758c04a629331bf9638",
     "source": "OpenAI",
     "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "TangiMap Uses AI to Enhance User Interaction with Physical Controls",
+    "summary": "MIT's TangiMap leverages an AI agent to customize the functionality of physical controls like buttons and sliders, allowing users to engage in creative tasks such as photo editing and music performance in a more intuitive and flexible manner. This innovative approach aims to make artistic processes more dynamic and personalized.",
+    "impact": "The technology has the potential to transform how users interact with creative tools, making art and music more accessible. However, its effectiveness and user reception remain to be fully evaluated.",
+    "category": "User Interface Innovations",
+    "id": "15de07f0ce6e60833b26",
+    "source": "MIT News AI",
+    "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
+    "date": "2026-11-24"
+  },
+  {
+    "title": "Guide to Running NVIDIA Cosmos 3 on Local AI Devices",
+    "summary": "NVIDIA has released a guide on utilizing Cosmos 3 for video generation on local AI devices using Hugging Face Diffusers. This resource addresses challenges related to GPU memory limits when handling large model weights and intermediate data during video generation tasks, providing strategies to optimize performance.",
+    "impact": "These insights could enhance accessibility for developers facing memory constraints on their local setups. However, without peer-reviewed validation, the effectiveness of these strategies should be considered preliminary.",
+    "category": "AI Tools",
+    "id": "ab1f5954949b8b3d7969",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
     "date": "2026-11-24"
   }
 ]
