@@ -1,5 +1,35 @@
 [
   {
+    "title": "VIRGO: A Novel Visuomotor Framework for Humanoid Robotics",
+    "summary": "Researchers have introduced VIRGO, a visuomotor framework that enables humanoid robots to autonomously perform various whole-body interactions using onboard visual feedback. Unlike existing systems, VIRGO uses a single policy derived from human demonstrations, allowing for diverse task execution without requiring teleoperated training data. The framework employs reinforcement learning techniques, achieving high performance in different tasks, including object interaction and dynamic setups, while demonstrating the ability to transfer skills to other robotic platforms without additional fine-tuning.",
+    "impact": "The findings suggest significant advancements in humanoid robotics, though implications for real-world application may be uncertain until peer-reviewed validation and broader testing are completed.",
+    "category": "Robotics",
+    "id": "fffb4af5497939da2173",
+    "source": "arXiv Robotics",
+    "url": "https://arxiv.org/abs/2611.35328",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Study Reveals Consistent Acoustic Deviations in Voiceless Obstruents Across TTS Architectures",
+    "summary": "Recent findings on arXiv explore the performance of eight text-to-speech (TTS) systems regarding voiceless fricatives and stops. The study shows that these systems exhibit significant acoustic-phonetic deviations from natural speech, especially at consonant-vowel (CV) and vowel-consonant (VC) boundaries. Results indicate that the deviations are consistent across different architectures, suggesting a pervasive issue in TTS technology that could impact perceptual quality.",
+    "impact": "These findings raise concerns about the fidelity of TTS outputs in representing natural speech, particularly affecting voiceless sounds, which could influence future TTS design and improvements. However, as a preprint, these results require further validation.",
+    "category": "Speech Synthesis",
+    "id": "faea610f2545228dcf11",
+    "source": "arXiv NLP",
+    "url": "https://arxiv.org/abs/2611.35127",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Bias Identified in LLM-Driven Algorithm Design: Centre Bias Exists, Findings Suggest",
+    "summary": "A recent preprint highlights potential centre bias in algorithms designed by large language models (LLMs) used for automated optimization. By analyzing 330 LLM-generated algorithms, researchers found a small percentage displayed bias toward the search-space center. Experiments indicated that algorithms trained on unshifted benchmarks underperformed when optimal solutions were moved, suggesting that training conditions significantly influence algorithm performance.",
+    "impact": "The findings raise concerns about the reliability of LLM-driven optimization methodologies, indicating a need for careful benchmark selection to mitigate inherent biases. However, these results are preliminary and require further validation.",
+    "category": "Algorithm Design",
+    "id": "f071e0fc04ae4b073163",
+    "source": "arXiv Neural Computing",
+    "url": "https://arxiv.org/abs/2611.35819",
+    "date": "2026-11-30"
+  },
+  {
     "title": "Anthropic Responds to Sabotage Accusations Against Claude",
     "summary": "Anthropic has publicly denied claims suggesting that its AI chatbot, Claude, is designed to sabotage specific work tasks. The company is actively addressing concerns regarding Claude's functionality and its impact on user productivity, as it seeks to clarify misconceptions surrounding the AI's behavior.",
     "impact": "The response from Anthropic may influence public perception and trust in AI technologies. However, concerns about AI reliability remain crucial, warranting ongoing scrutiny of AI behavior in diverse applications.",
