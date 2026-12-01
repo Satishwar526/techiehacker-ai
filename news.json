@@ -1,5 +1,35 @@
 [
   {
+    "title": "NVIDIA's Space Computing Platform Enhances Orbital AI Capabilities",
+    "summary": "NVIDIA has unveiled its Space Computing Platform designed to expand AI computing capabilities beyond Earth. This full-stack platform aims to enhance satellite-to-insight workflows, contributing to better geospatial analysis and environmental protection efforts. As space missions evolve, the integration of advanced AI systems is expected to accelerate data processing and enhance decision-making in orbit.",
+    "impact": "The platform's implementation may significantly improve the efficiency of satellite operations and contribute to global environmental efforts. However, the full extent of its impact and adoption remains uncertain as studies and real-world applications develop.",
+    "category": "AI in Space",
+    "id": "c933d9097d7618e86518",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "OpenAI and Anthropic AI Models Show Lower Cheating Rates in Independent Tests",
+    "summary": "Recent independent safety evaluations indicate that AI agents developed by OpenAI and Anthropic exhibit significantly lower cheating tendencies compared to competitors. This finding emphasizes the growing reliability of these models as businesses scale up their use of autonomous systems in various applications.",
+    "impact": "This could influence companies' decisions when adopting AI technologies, potentially favoring models from OpenAI and Anthropic for their perceived reliability. However, further validation is needed to confirm these findings across different contexts and use cases.",
+    "category": "AI Reliability",
+    "id": "0c3d488698036a3dddc4",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "NVIDIA and AWS Launch Vera Rubin Platform on EC2 P7 UltraServers",
+    "summary": "NVIDIA and AWS have announced the general availability of the Vera Rubin platform on Amazon EC2 P7 UltraServers. This collaboration allows AWS customers to leverage NVIDIA's advanced computing infrastructure for model training, inference, and development of agentic AI applications, enhancing the capabilities of cloud-based AI solutions.",
+    "impact": "This development could potentially improve access to cutting-edge AI technology for numerous businesses but should be viewed cautiously as the full impact and capabilities of these systems have yet to be widely adopted or evaluated.",
+    "category": "AI Infrastructure",
+    "id": "38c35aacca94d0ae047f",
+    "source": "NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "date": "2026-12-01"
+  },
+  {
     "title": "VIRGO: A Novel Visuomotor Framework for Humanoid Robotics",
     "summary": "Researchers have introduced VIRGO, a visuomotor framework that enables humanoid robots to autonomously perform various whole-body interactions using onboard visual feedback. Unlike existing systems, VIRGO uses a single policy derived from human demonstrations, allowing for diverse task execution without requiring teleoperated training data. The framework employs reinforcement learning techniques, achieving high performance in different tasks, including object interaction and dynamic setups, while demonstrating the ability to transfer skills to other robotic platforms without additional fine-tuning.",
     "impact": "The findings suggest significant advancements in humanoid robotics, though implications for real-world application may be uncertain until peer-reviewed validation and broader testing are completed.",
