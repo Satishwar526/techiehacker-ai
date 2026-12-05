@@ -1,5 +1,25 @@
 [
   {
+    "title": "New Benchmarking Framework FantasticML Aims to Improve ML Research Verification",
+    "summary": "Berkeley AI Research introduces FantasticML, a new benchmark designed to enhance the reliability of progress verification in machine learning (ML). While large language models show superhuman performance in areas like mathematics and theoretical computer science, similar breakthroughs in empirical ML are lacking. FantasticML features 48 expert-verified tasks that redefine research benchmarks by focusing on competitive research questions rather than reproducing single papers. This framework is expected to yield a clearer understanding of the methods and improvements in the field.",
+    "impact": "The introduction of FantasticML may help bridge the verification gap in ML research; however, the framework's effectiveness in truly advancing the field remains to be seen. The reliance on expert verification and existing techniques may not resolve deeper issues in method divergences.",
+    "category": "Benchmarking",
+    "id": "e3da7edc78ad1d02686a",
+    "source": "Berkeley AI Research",
+    "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Nvidia Cites Leadership Issues in Delayed Quarterly Report",
+    "summary": "In its latest SEC filing, Nvidia attributed the delay of its quarterly earnings report to problems identified with \"the tone at the top,\" implying issues within its senior management. This revelation comes amid ongoing scrutiny from regulatory authorities regarding the company's operations and management practices.",
+    "impact": "The identification of leadership issues could impact investor confidence and signal potential governance problems within the company. However, the full implications remain uncertain and depend on subsequent investigations and findings.",
+    "category": "Corporate Governance",
+    "id": "39c310c23ba3fb012435",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "date": "2026-12-05"
+  },
+  {
     "title": "Nvidia CEO Jensen Huang Faces Senate Scrutiny Over Credibility Issues",
     "summary": "In a recent Senate hearing, Nvidia CEO Jensen Huang was confronted by bipartisan senators regarding various allegations, including chip smuggling to China and questionable past associations. The intense questioning raised significant concerns about Huang's credibility, impacting public perception of the company as it navigates sensitive geopolitical issues.",
     "impact": "The implications of these discussions may impact Nvidia's business dealings and public trust, particularly regarding its operations in China. While the outcomes of such hearings can influence regulatory scrutiny, the broader effects on Nvidia's performance remain uncertain.",
@@ -7,6 +27,16 @@
     "id": "458d16cbba8b2a9d7539",
     "source": "TechCrunch AI",
     "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "NVIDIA NIM Tuning Achieves 2x Throughput for Open Models",
+    "summary": "NVIDIA has introduced NIM Tuning, a technique designed to enhance the throughput of open models by up to two times. This process allows inference teams to quickly and efficiently deploy new models in production environments by optimizing aspects such as checkpoint compatibility and performance metrics. This advancement aims to streamline the workflow associated with integrating open models into real-world applications.",
+    "impact": "If the claims are validated, this enhancement could significantly improve the efficiency of deploying AI models, potentially accelerating innovation in various sectors that utilize open models. However, the effectiveness of NIM Tuning in diverse environments remains to be fully assessed.",
+    "category": "AI Optimization",
+    "id": "eb1ca91dabc016f803af",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
     "date": "2026-12-04"
   },
   {
