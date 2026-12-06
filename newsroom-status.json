@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-05T11:02:02.407477+00:00",
+  "checked_at": "2026-12-06T10:43:23.904012+00:00",
   "feeds": {
     "OpenAI": {
       "status": "Fetched",
-      "entries": 1446
+      "entries": 1447
     },
     "Google AI": {
       "status": "Fetched",
@@ -102,7 +102,7 @@
       "entries": 10
     }
   },
-  "published": 3,
+  "published": 2,
   "errors": 0,
-  "eligible": 61
+  "eligible": 57
 }

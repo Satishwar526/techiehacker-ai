@@ -20,6 +20,16 @@
     "date": "2026-12-05"
   },
   {
+    "title": "OpenAI and Anthropic Highlight Cryptography Weaknesses, Advocate for Post-Quantum Standards",
+    "summary": "In a joint statement, OpenAI and Anthropic revealed vulnerabilities in certain online cryptographic methods, urging for the swift implementation of NIST's post-quantum standards, which they assert remain secure. This advocacy aims to enhance cybersecurity in the face of evolving technological threats.",
+    "impact": "The implications of these findings could lead to a reassessment of existing cryptographic protocols, urging organizations to adopt more secure methods sooner. Still, the actual extent of the identified weaknesses remains to be fully evaluated.",
+    "category": "AI and Cybersecurity",
+    "id": "4f74d0be62886077cb1d",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "date": "2026-12-05"
+  },
+  {
     "title": "Nvidia CEO Jensen Huang Faces Senate Scrutiny Over Credibility Issues",
     "summary": "In a recent Senate hearing, Nvidia CEO Jensen Huang was confronted by bipartisan senators regarding various allegations, including chip smuggling to China and questionable past associations. The intense questioning raised significant concerns about Huang's credibility, impacting public perception of the company as it navigates sensitive geopolitical issues.",
     "impact": "The implications of these discussions may impact Nvidia's business dealings and public trust, particularly regarding its operations in China. While the outcomes of such hearings can influence regulatory scrutiny, the broader effects on Nvidia's performance remain uncertain.",
@@ -37,6 +47,16 @@
     "id": "eb1ca91dabc016f803af",
     "source": "NVIDIA Developer",
     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "NVIDIA Introduces New Metrics for Evaluating GPU Compute Efficiency in LLM Training",
+    "summary": "NVIDIA has highlighted the importance of Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) as critical benchmarks for assessing machine learning training efficiency. These metrics are essential for optimizing performance during large language model training, allowing developers to better gauge the effectiveness of GPU resources at scale.",
+    "impact": "The introduction of MFU and HFU metrics could significantly influence how developers approach model training efficiency, though their practical implications remain to be fully verified in real-world applications.",
+    "category": "AI Efficiency Metrics",
+    "id": "f8c79ba1395ec20e062e",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
     "date": "2026-12-04"
   },
   {
