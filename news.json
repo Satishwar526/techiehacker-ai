@@ -1,5 +1,35 @@
 [
   {
+    "title": "Advancements in Spiking Neural Networks for Model Predictive Control",
+    "summary": "A new preprint details a novel approach to model predictive control (MPC) using fully spiking neural networks. This method eliminates the need for external optimization processors by allowing the network to solve constrained quadratic programming tasks through its own dynamics. The study showcases effective closed-loop tracking in practical systems and establishes a theoretical framework linking the steady-state error to neuron count in the model.",
+    "impact": "These findings suggest potential for enhanced efficiency in real-time control applications. However, further validation is needed, as they are based on preprint claims and not yet peer-reviewed.",
+    "category": "Neural Networks",
+    "id": "fe76b9a6ed48898960c4",
+    "source": "arXiv Neural Computing",
+    "url": "https://arxiv.org/abs/2612.06517",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "New Deep Learning Model Links Weather Changes to Rising Electricity Demand",
+    "summary": "Recent findings from a preprint on arXiv introduce a deep learning model that integrates localized weather data to forecast electricity demand across the US. The study highlights significant shifts in energy demand due to climate change, notably a decrease in winter demand and an increase in summer demand. The model, achieving a mean absolute percentage error (MAPE) of 2.1-4.5, underscores the potential risks of underestimating demand, especially for over 15.9 million households, if climate impacts are ignored.",
+    "impact": "These preprint findings suggest that electricity providers may need to adapt strategies to account for climate-induced demand shifts. However, being preliminary, they require further validation and peer review to confirm their implications for energy policy and infrastructure planning.",
+    "category": "Climate Impact on Energy",
+    "id": "f99b82309dbf373dade4",
+    "source": "arXiv ML",
+    "url": "https://arxiv.org/abs/2612.06335",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "New Kalman Posterior Sampling Method Shows Promise in Scientific Simulations",
+    "summary": "A new preprint introduces Kalman Posterior Sampling (KPS) for effective modeling of non-Gaussian measurements from stochastic numerical simulators. KPS combines a diffusion prior with a linearized likelihood, optimizing performance in scenarios where traditional likelihood functions are not available. Initial benchmarks in latent fluid dynamics indicate that KPS significantly outperforms existing methods in accuracy and uncertainty calibration, utilizing as few as 16 particles.",
+    "impact": "These findings, while promising, are preliminary and require further validation through peer review. Their effectiveness in real-world applications remains to be determined.",
+    "category": "Machine Learning",
+    "id": "f135d089e9c850991431",
+    "source": "arXiv Machine Learning Statistics",
+    "url": "https://arxiv.org/abs/2612.07328",
+    "date": "2026-12-07"
+  },
+  {
     "title": "New Benchmarking Framework FantasticML Aims to Improve ML Research Verification",
     "summary": "Berkeley AI Research introduces FantasticML, a new benchmark designed to enhance the reliability of progress verification in machine learning (ML). While large language models show superhuman performance in areas like mathematics and theoretical computer science, similar breakthroughs in empirical ML are lacking. FantasticML features 48 expert-verified tasks that redefine research benchmarks by focusing on competitive research questions rather than reproducing single papers. This framework is expected to yield a clearer understanding of the methods and improvements in the field.",
     "impact": "The introduction of FantasticML may help bridge the verification gap in ML research; however, the framework's effectiveness in truly advancing the field remains to be seen. The reliance on expert verification and existing techniques may not resolve deeper issues in method divergences.",

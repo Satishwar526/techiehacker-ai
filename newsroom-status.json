@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T10:43:23.904012+00:00",
+  "checked_at": "2026-12-07T11:55:35.641649+00:00",
   "feeds": {
     "OpenAI": {
       "status": "Fetched",
@@ -46,16 +46,16 @@
       "entries": 100
     },
     "arXiv AI": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 339
     },
     "arXiv ML": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 371
     },
     "arXiv NLP": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 141
     },
     "NVIDIA Developer": {
       "status": "Fetched",
@@ -78,20 +78,20 @@
       "entries": 15
     },
     "arXiv Computer Vision": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 326
     },
     "arXiv Robotics": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 110
     },
     "arXiv Neural Computing": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 9
     },
     "arXiv Machine Learning Statistics": {
-      "status": "No entries",
-      "entries": 0
+      "status": "Fetched",
+      "entries": 51
     },
     "MIT Robotics": {
       "status": "Fetch failed",
@@ -102,7 +102,7 @@
       "entries": 10
     }
   },
-  "published": 2,
+  "published": 3,
   "errors": 0,
-  "eligible": 57
+  "eligible": 131
 }
