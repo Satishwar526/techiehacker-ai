@@ -1,5 +1,35 @@
 [
   {
+    "title": "Inco AI Secures $45 Million to Enhance AI Inference Through AI Agents",
+    "summary": "Inco AI, established just six months ago, has successfully raised $45 million to develop AI agents aimed at accelerating the performance and cost-effectiveness of AI processes. Despite the high costs associated with the chips necessary for its technology, the startup believes its proprietary engineering expertise will maintain its competitive edge in the market, while keeping its research open for public use.",
+    "impact": "The success of Inco AI's strategy could influence the broader AI landscape by potentially lowering operational costs and increasing efficiency, though the long-term viability of its approach remains uncertain.",
+    "category": "AI Efficiency",
+    "id": "e197f2b6f671a6ab3dfd",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Introducing Programmatic Inference: A New Paradigm for Language-Model Requests",
+    "summary": "A recent preprint on arXiv presents 'Programmatic Inference' (ProgInf), a novel approach that transforms language-model requests into self-verifying executable programs. This method aims to enhance verification, fault localization, and targeted repairs during language model operations. Initial findings indicate that ProgInf significantly outperforms traditional direct generation methods on several benchmarks, demonstrating improvements in both instruction-following metrics and efficiency in program execution.",
+    "impact": "These preliminary findings suggest that Programmatic Inference could enhance the reliability and efficiency of language models, particularly in complex applications. However, as this is a preprint, the results require further validation through peer-reviewed studies.",
+    "category": "AI Language Models",
+    "id": "f83bf628afc056892d3a",
+    "source": "arXiv NLP",
+    "url": "https://arxiv.org/abs/2612.08326",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "New Graph Neural Network Framework Improves EV Charging Demand Forecasting",
+    "summary": "Recent research introduces a novel spatio-temporal graph neural network (STGNN) framework aimed at enhancing energy demand forecasting for electric vehicle charging stations. By integrating diverse data, such as historical load profiles and population density, the study claims improved accuracy over traditional methods like LSTM and GRU in forecasting scenarios across various urban landscapes, achieving notable reductions in prediction error.",
+    "impact": "If validated, these findings could significantly enhance energy management for electric vehicle infrastructure, potentially informing better grid stability practices. However, results are preliminary and require further peer review and testing in real-world applications.",
+    "category": "AI for Sustainability",
+    "id": "f7f8d928029b5e9c93e7",
+    "source": "arXiv ML",
+    "url": "https://arxiv.org/abs/2612.07986",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Advancements in Spiking Neural Networks for Model Predictive Control",
     "summary": "A new preprint details a novel approach to model predictive control (MPC) using fully spiking neural networks. This method eliminates the need for external optimization processors by allowing the network to solve constrained quadratic programming tasks through its own dynamics. The study showcases effective closed-loop tracking in practical systems and establishes a theoretical framework linking the steady-state error to neuron count in the model.",
     "impact": "These findings suggest potential for enhanced efficiency in real-time control applications. However, further validation is needed, as they are based on preprint claims and not yet peer-reviewed.",
