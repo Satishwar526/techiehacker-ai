@@ -1,5 +1,35 @@
 [
   {
+    "title": "Hyland and AWS Develop AI Governance Framework with AgentCore",
+    "summary": "Hyland and AWS have collaborated to create a prototype for AI agent governance using Amazon Bedrock's AgentCore. This innovation involves giving each AI agent version a unique, committee-approved 'passport' that is verified at every call, ensuring compliance and oversight. The framework allows for governance checkpoints and the ability to pause or revoke individual agent versions independently.",
+    "impact": "The implementation of this governance system could enhance AI accountability and safety. However, its effectiveness in diverse operational contexts remains to be fully verified.",
+    "category": "AI Governance",
+    "id": "545a388b131acfbb4866",
+    "source": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Developers Leverage Frontier AI Agents with NVIDIA Omniverse for Simulation Applications",
+    "summary": "NVIDIA discusses how developers are utilizing frontier AI models alongside its Omniverse libraries to create sophisticated simulations. This integration allows for the assembly of assets and the connection of physics and rendering, facilitating the exploration of scenarios and design improvements. The approach aims to streamline the development process for various applications.",
+    "impact": "The use of frontier AI in simulation development may enhance efficiency and creativity in design, though the practical effectiveness of these methods is still being evaluated.",
+    "category": "AI in Simulation",
+    "id": "5beef147a7815df46333",
+    "source": "NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Accelerate NVIDIA OptiX Development with New AI Tool MockOptix",
+    "summary": "NVIDIA introduces MockOptix, an AI-powered tool designed to streamline the development of OptiX applications. The tool assists in quick refactoring and feature addition, enabling developers to efficiently manage changes in API calls and complex structures within their projects.",
+    "impact": "The integration of AI into application development suggests a potential shift towards more automated solutions, but the effectiveness of MockOptix in real-world scenarios remains to be validated through broader use and testing.",
+    "category": "AI Development Tools",
+    "id": "fe7494778d33e4592c0f",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+    "date": "2026-12-10"
+  },
+  {
     "title": "Amazon's New AI Device Raises Privacy Concerns",
     "summary": "Amazon has introduced the Bee Eclipse, a small pink gadget recognized for its always-on listening capability. This device reportedly monitored conversations continuously for four days, sparking discussions about its implications for user privacy and data security. The implementation of such technology demonstrates a growing trend in AI devices that may compromise personal privacy.",
     "impact": "The findings indicate potential privacy risks as these gadgets collect audio data without explicit user consent. However, the exact extent of data collection remains uncertain, raising alarms over consumer protection and regulatory scrutiny.",
