@@ -1,5 +1,35 @@
 [
   {
+    "title": "AWS Unveils Claude Managed Agents for Amazon Bedrock",
+    "summary": "Amazon Web Services has announced the preview of Claude Managed Agents for its Amazon Bedrock platform. This new feature allows users to run Anthropic's managed agent loop as an AWS service, with model calls executed under an IAM role within the user's account, ensuring controlled environments and access to private systems via the AgentCore Gateway. The announcement includes a guide for building the first agent using this service.",
+    "impact": "While AWS's introduction of Claude Managed Agents could enhance accessibility and control for developers, the full implications of these features remain uncertain until further user feedback and official evaluations are conducted.",
+    "category": "AI Development",
+    "id": "707e1fa2e1e8b6301e10",
+    "source": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Startup Inspired by SpaceX Secures $320M for Innovative Heat Pump Technology",
+    "summary": "Karman, a startup developing cutting-edge heat pump technology, has raised $320 million in funding. The company claims its Heat Pump Unit (HPU) can efficiently manage heat loads in data centers, offering the capacity to displace five traditional chillers while consuming 10% less energy. This approach could significantly reduce energy costs and improve sustainability in data center operations.",
+    "impact": "If the claims hold true, Karman's technology may lead to more sustainable data center cooling solutions, although further validation of its effectiveness is needed.",
+    "category": "Energy Efficiency in AI Tech",
+    "id": "b827c50a7456b365e039",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Entmax Sampling Through Additive Score Noise: New Insights",
+    "summary": "A new preprint discusses conditions under which sparse entmax probabilities can be sampled via an argmax influenced by additive score-independent noise. The findings indicate that while sparsemax allows such a representation through three alternatives, $1.5$-entmax requires four. The research establishes nonnegative probability adjustments and presents a uniform error bound for additive noise sampling scenarios.",
+    "impact": "These findings could have implications for the design of probabilistic models in machine learning, particularly regarding noise handling and sampling efficiency, though they warrant further validation as preprint claims.",
+    "category": "Machine Learning",
+    "id": "fe01667ff445e183bbdb",
+    "source": "arXiv Machine Learning Statistics",
+    "url": "https://arxiv.org/abs/2612.17151",
+    "date": "2026-12-11"
+  },
+  {
     "title": "Hyland and AWS Develop AI Governance Framework with AgentCore",
     "summary": "Hyland and AWS have collaborated to create a prototype for AI agent governance using Amazon Bedrock's AgentCore. This innovation involves giving each AI agent version a unique, committee-approved 'passport' that is verified at every call, ensuring compliance and oversight. The framework allows for governance checkpoints and the ability to pause or revoke individual agent versions independently.",
     "impact": "The implementation of this governance system could enhance AI accountability and safety. However, its effectiveness in diverse operational contexts remains to be fully verified.",
