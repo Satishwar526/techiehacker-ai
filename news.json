@@ -1,5 +1,25 @@
 [
   {
+    "title": "New Algorithms for Efficient Multi-Objective Boolean Optimization",
+    "summary": "Recent preprint findings propose SAT-based algorithms aimed at Multi-Objective Boolean Optimization (MOBO). The work addresses the challenge of identifying user preferences in high-dimensional optimization spaces where conventional Pareto front enumeration is computationally intensive. By prioritizing user-defined trade-offs, these algorithms seek to offer a concise and efficient set of solutions while minimizing computational effort. The proposed approach reportedly yields better performance compared to existing methods, with faster computation times.",
+    "impact": "While the findings present promising advancements in MOBO problem-solving, being preprints, they await rigorous peer review. Hence, practical applicability and efficacy in real-world scenarios remain to be verified.",
+    "category": "AI Optimization",
+    "id": "e51dd392bf7157422553",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.15677",
+    "date": "2026-12-12"
+  },
+  {
+    "title": "Hyprlabs Unveils Shape-Shifting Delivery Robot with No Delivery Fees",
+    "summary": "Zoox co-founder Tim Kentley-Klay has launched Hyprlabs, focusing on an innovative delivery robot capable of changing shapes. The company's business model aims to eliminate delivery fees, potentially disrupting traditional delivery services.",
+    "impact": "If Hyprlabs' model proves effective, it could redefine the logistics industry, though the feasibility and acceptance of such a robot remain to be seen.",
+    "category": "AI Robotics",
+    "id": "6913132630c2d3374908",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "date": "2026-12-12"
+  },
+  {
     "title": "AWS Unveils Claude Managed Agents for Amazon Bedrock",
     "summary": "Amazon Web Services has announced the preview of Claude Managed Agents for its Amazon Bedrock platform. This new feature allows users to run Anthropic's managed agent loop as an AWS service, with model calls executed under an IAM role within the user's account, ensuring controlled environments and access to private systems via the AgentCore Gateway. The announcement includes a guide for building the first agent using this service.",
     "impact": "While AWS's introduction of Claude Managed Agents could enhance accessibility and control for developers, the full implications of these features remain uncertain until further user feedback and official evaluations are conducted.",
@@ -27,6 +47,16 @@
     "id": "fe01667ff445e183bbdb",
     "source": "arXiv Machine Learning Statistics",
     "url": "https://arxiv.org/abs/2612.17151",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "NVIDIA Introduces Nemotron to Enhance Retail AI Capabilities",
+    "summary": "NVIDIA has unveiled Nemotron, an advanced AI assistant designed to help retailers efficiently serve more customers simultaneously. This technology aims to bridge the gap between retailers and shoppers by integrating third-party AI agents into the retail experience, potentially transforming customer interactions and service efficiency in a rapidly evolving retail landscape.",
+    "impact": "The deployment of Nemotron may significantly optimize customer service in retail environments, though its overall effectiveness will depend on user adoption and integration with existing systems.",
+    "category": "Retail AI",
+    "id": "4f06ba59d7e646f622a4",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
     "date": "2026-12-11"
   },
   {
