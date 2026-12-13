@@ -1,5 +1,15 @@
 [
   {
+    "title": "Video Games like Tetris May Mitigate AI Cyberattack Threats, Researchers Claim",
+    "summary": "Researchers have identified that certain video games, including Tetris, can serve as effective tools in countering AI-driven cyberattacks. This unexpected finding suggests that the cognitive benefits and strategic thinking honed through gaming may enhance defenses against advanced digital threats.",
+    "impact": "While the findings are intriguing, they are preliminary and should be approached with caution until further validation and peer review can confirm their effectiveness in cyber defense strategies.",
+    "category": "Security",
+    "id": "2cc31cfc788505769965",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "date": "2026-12-13"
+  },
+  {
     "title": "New Algorithms for Efficient Multi-Objective Boolean Optimization",
     "summary": "Recent preprint findings propose SAT-based algorithms aimed at Multi-Objective Boolean Optimization (MOBO). The work addresses the challenge of identifying user preferences in high-dimensional optimization spaces where conventional Pareto front enumeration is computationally intensive. By prioritizing user-defined trade-offs, these algorithms seek to offer a concise and efficient set of solutions while minimizing computational effort. The proposed approach reportedly yields better performance compared to existing methods, with faster computation times.",
     "impact": "While the findings present promising advancements in MOBO problem-solving, being preprints, they await rigorous peer review. Hence, practical applicability and efficacy in real-world scenarios remain to be verified.",
@@ -57,6 +67,26 @@
     "id": "4f06ba59d7e646f622a4",
     "source": "NVIDIA Developer",
     "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Microsoft Showcases AI Research at NeurIPS 2026",
+    "summary": "At the NeurIPS 2026 conference, Microsoft highlighted its extensive research in artificial intelligence, showcasing seven papers selected for oral presentations. The focus was on enhancing frontier AI capabilities, foundational advancements, and the practical impact of these technologies across various sectors including businesses and governments. Microsoft's efforts underscore the potential of AI to reach billions globally.",
+    "impact": "While the presented findings are promising, they remain subject to peer review and further validation within the broader research community.",
+    "category": "AI Research",
+    "id": "596762f30636b0c9b6e0",
+    "source": "Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Mozilla Utilizes GPT-6 Cyber to Identify 146 Bugs in Firefox",
+    "summary": "Mozilla has successfully discovered 146 bugs in its Firefox browser within a three-week testing period using GPT-6 Cyber. The company's engineering team is currently evaluating these findings and implementing necessary fixes before they are made available to users.",
+    "impact": "While these findings suggest the potential effectiveness of AI in software testing, further validation in peer-reviewed environments is necessary to assess the reliability and implications of using AI tools in such a capacity.",
+    "category": "AI in Software Development",
+    "id": "e81222d1930030d56abf",
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "date": "2026-12-11"
   },
   {
