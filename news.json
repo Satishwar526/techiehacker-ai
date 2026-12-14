@@ -1,5 +1,35 @@
 [
   {
+    "title": "Research Reveals Resilience of AI Safety Measures Against Model Edits",
+    "summary": "Researchers at Microsoft have found that while certain small edits to AI models can effectively remove refusal behaviors to harmful requests, a training-based defense mechanism known as Fool's Gold continues to safeguard against misleading responses. This highlights the ongoing challenge of ensuring AI safety even as modification techniques evolve. The findings suggest that AI safety measures must adapt and remain robust in the face of new vulnerabilities.",
+    "impact": "These findings underscore the importance of resilient AI safety protocols, indicating that even advanced modification techniques require strong countermeasures to ensure safe AI behavior. The persistence of training-based defenses may help maintain safety standards despite evolving AI capabilities.",
+    "category": "AI Safety",
+    "id": "a70ebebad4f48ceb6c7e",
+    "source": "Microsoft Research",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Investing in AI: Strategies for Companies Amid Rapid Model Developments",
+    "summary": "NVIDIA's Nemotron Labs blog explores how companies can leverage advancements in open AI models, datasets, and training techniques. It emphasizes practical applications on NVIDIA platforms to build specialized AI systems, highlighting the importance of investing in open stacks to maximize value in production environments.",
+    "impact": "As AI technologies evolve, companies are encouraged to adopt open model strategies, which could potentially provide a competitive edge. However, the effectiveness of these approaches may vary and should be evaluated carefully.",
+    "category": "AI Investment Strategies",
+    "id": "753f06bdc4db4339fd31",
+    "source": "NVIDIA",
+    "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "NVIDIA Releases New Tools for Mixed-Integer Programming with cuOpt",
+    "summary": "NVIDIA has introduced coding agents that enhance the usability of its cuOpt software for tackling mixed-integer programming (MIP) challenges. These tools aim to streamline the process of testing various problem formulations and optimizing solver parameters, potentially improving efficiency in computational tasks related to MIP. This advancement could facilitate a broader range of applications in operations research and related fields.",
+    "impact": "The inclusion of reusable MIP algorithms could significantly benefit researchers and practitioners by simplifying complex problem-solving approaches. However, the effectiveness of these tools remains to be fully validated.",
+    "category": "AI Optimization",
+    "id": "d024f29a89a6a83b9d27",
+    "source": "NVIDIA Developer",
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+    "date": "2026-12-14"
+  },
+  {
     "title": "Video Games like Tetris May Mitigate AI Cyberattack Threats, Researchers Claim",
     "summary": "Researchers have identified that certain video games, including Tetris, can serve as effective tools in countering AI-driven cyberattacks. This unexpected finding suggests that the cognitive benefits and strategic thinking honed through gaming may enhance defenses against advanced digital threats.",
     "impact": "While the findings are intriguing, they are preliminary and should be approached with caution until further validation and peer review can confirm their effectiveness in cyber defense strategies.",
