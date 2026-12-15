@@ -1,5 +1,35 @@
 [
   {
+    "title": "Nvidia Launches First Open Weight Decision Model Amid Leadership Controversy",
+    "summary": "Despite ongoing scrutiny over CEO Jensen Huang's recent challenges, Nvidia has introduced its first open weight decision model. This advancement aims to enhance decision-making capabilities in AI applications, building on the company's reputation for innovation in artificial intelligence technologies.",
+    "impact": "The introduction of this model may significantly influence the competitive landscape of AI decision-making tools; however, its actual effectiveness and adoption depend on broader market reception and performance evaluations.",
+    "category": "AI Development",
+    "id": "eecd25eb3c4af6173ab9",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Churchill Downs Scales AI Wagering Assistant for Kentucky Derby with Amazon Bedrock",
+    "summary": "Churchill Downs has enhanced its AI wagering assistant, Paddock PRO, using Amazon Bedrock as it prepares for increased demand during the Kentucky Derby. Collaborating with the AWS Generative AI Innovation Center, the team refined various components such as throttling and prompt design, and developed a new version with AgentCore, focusing on real-time evaluation against established benchmarks and simulated players.",
+    "impact": "These enhancements aim to improve user experience and operational efficiency during peak times. However, the effectiveness of the preprint findings has yet to be validated through peer review.",
+    "category": "AI in Gaming",
+    "id": "e3439fd096ec3c409eed",
+    "source": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "OpenAI Explores NGINX HTTP/2 Vulnerability Using GPT-6 Cyber",
+    "summary": "OpenAI has applied its GPT-6 Cyber model along with dynamic weird machine programming techniques to evaluate a vulnerability in NGINX HTTP/2. Their findings suggest that certain security flaws may be more easily exploitable than earlier assessments indicated.",
+    "impact": "The implications of this research could affect web server security, potentially prompting developers to reassess their vulnerability management strategies. However, these claims are based on preprint findings and have not undergone peer review.",
+    "category": "AI Security",
+    "id": "e86aae62215a24bc76a7",
+    "source": "OpenAI",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-15"
+  },
+  {
     "title": "Research Reveals Resilience of AI Safety Measures Against Model Edits",
     "summary": "Researchers at Microsoft have found that while certain small edits to AI models can effectively remove refusal behaviors to harmful requests, a training-based defense mechanism known as Fool's Gold continues to safeguard against misleading responses. This highlights the ongoing challenge of ensuring AI safety even as modification techniques evolve. The findings suggest that AI safety measures must adapt and remain robust in the face of new vulnerabilities.",
     "impact": "These findings underscore the importance of resilient AI safety protocols, indicating that even advanced modification techniques require strong countermeasures to ensure safe AI behavior. The persistence of training-based defenses may help maintain safety standards despite evolving AI capabilities.",
