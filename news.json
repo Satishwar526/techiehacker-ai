@@ -1,5 +1,35 @@
 [
   {
+    "title": "New Insights into Multimodal Medical Decision-Making with System One Models",
+    "summary": "A recent preprint on arXiv presents a study called Medical SysOne, which investigates the effectiveness of autoregressive versus non-autoregressive decision-making models in multimodal medical scenarios. The research highlights the trade-offs between efficiency and accuracy in medical reasoning tasks, suggesting that the optimal model design may vary by task and context. Authors recommend a tailored approach rather than a one-size-fits-all solution for medical decision-making.",
+    "impact": "These findings may influence future developments in AI medical reasoning systems, emphasizing the need for nuanced model designs. However, since this is a preprint and not peer-reviewed, further validation is necessary before drawing definitive conclusions.",
+    "category": "AI in Healthcare",
+    "id": "fe9024c378b1a8b0d2ed",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23041",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Impact of Weight Decay Practices on Forgetting in Continual Learning",
+    "summary": "Recent preprint findings from arXiv highlight significant differences in continual learning outcomes between coupled weight decay and decoupled weight decay. Testing on 20-task Split CIFAR-100 with ResNet-18, the study shows that coupled decay reduces final accuracy compared to AdamW, particularly in experience replay and LwF methods. The research identifies mechanisms behind this effect, advising the use of decoupled decay and careful management of gradient-silent parameters to improve model performance in continual learning settings.",
+    "impact": "These findings suggest a need for reevaluation of weight decay strategies in continual learning frameworks. The potential drop in accuracy due to coupled weight decay could influence model training practices, particularly for tasks requiring long-term knowledge retention.",
+    "category": "Continual Learning",
+    "id": "f64ef9e7b7420113e29f",
+    "source": "arXiv Neural Computing",
+    "url": "https://arxiv.org/abs/2612.24452",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Introducing Grounded Entity Memory for Enhanced Conversational ASR Performance",
+    "summary": "A new preprint on arXiv presents a method called grounded entity memory (HWM) to improve conversational Automatic Speech Recognition (ASR) systems. Unlike traditional systems that rely on a fixed vocabulary, HWM allows ASR to adapt mid-conversation by identifying and incorporating new entities. Initial results show significant reductions in Word Error Rate (WER) across various datasets, suggesting enhanced accuracy for both batch and streaming inference.",
+    "impact": "These findings, while promising, are not yet peer-reviewed and should be interpreted cautiously. The technique may represent a significant step forward in adaptive ASR but requires further validation in diverse real-world scenarios before broader implementation.",
+    "category": "Conversational AI",
+    "id": "f248eb76f6ee51c9113d",
+    "source": "arXiv NLP",
+    "url": "https://arxiv.org/abs/2612.23471",
+    "date": "2026-12-16"
+  },
+  {
     "title": "Nvidia Launches First Open Weight Decision Model Amid Leadership Controversy",
     "summary": "Despite ongoing scrutiny over CEO Jensen Huang's recent challenges, Nvidia has introduced its first open weight decision model. This advancement aims to enhance decision-making capabilities in AI applications, building on the company's reputation for innovation in artificial intelligence technologies.",
     "impact": "The introduction of this model may significantly influence the competitive landscape of AI decision-making tools; however, its actual effectiveness and adoption depend on broader market reception and performance evaluations.",
