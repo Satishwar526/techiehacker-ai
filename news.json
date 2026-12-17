@@ -1,5 +1,35 @@
 [
   {
+    "title": "New Neuromorphic Engine Promises Significant Energy Efficiency in Spiking Neural Networks",
+    "summary": "A recent preprint presents a Timing-Encoded Power-of-Two Supervised Learning (TEP-SL) engine designed for spiking neural networks (SNNs). This innovation addresses energy inefficiencies in SNN training by replacing traditional weight-update mechanisms with an event-driven approach, significantly reducing power consumption during synaptic operations—up to 98.2% on FPGA and 84.3% on ASIC. The TEP-SL engine aims to merge inference and learning, achieving rapid latencies of approximately 55.6 microseconds in FPGA and 11.3 microseconds in ASIC configurations.",
+    "impact": "The findings, while promising, remain unverified as they are from a preprint study. If validated, this engine could substantially advance the field of neural computation, but further peer review is needed to determine its broader applicability.",
+    "category": "Neuromorphic Computing",
+    "id": "fd96921063acfc1e8ce9",
+    "source": "arXiv Neural Computing",
+    "url": "https://arxiv.org/abs/2606.06159",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "New Approach Improves Test-Time Adaptation Using Multi-Shift Consensus Distillation",
+    "summary": "Researchers introduced Multi-Shift Consensus Distillation (MSCD) for enhancing test-time adaptation (TTA) in scenarios involving different corruption categories. By leveraging relationships among variously corrupted test samples, this method employs category-specific teachers and knowledge distillation to create a unified student model. In experiments across audio models and benchmarks, MSCD demonstrated a mean performance enhancement of 4.03 percentage points over existing techniques in a majority of tested scenarios.",
+    "impact": "If validated, MSCD could streamline model deployment across corruption types, potentially reducing the need for multiple models. However, further peer-reviewed research is necessary to confirm these findings and their practical applications.",
+    "category": "TTA and Model Adaptation",
+    "id": "f6b4a73fe9ba1e9b9f98",
+    "source": "arXiv ML",
+    "url": "https://arxiv.org/abs/2612.25458",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Introduction of AutoCOLMAP: A New Approach to Tuning Structure from Motion",
+    "summary": "A recent preprint introduces AutoCOLMAP, a system designed to automate the tuning of parameters in COLMAP, which is crucial for 3D Gaussian Splatting (3DGS). The framework analyzes image statistics and metadata to configure optimal settings, allowing a language model agent to explore and evaluate different configurations. Initial results indicate that AutoCOLMAP significantly improves frame registration and rendering quality in various datasets, such as ARKitScenes and ScanNet++.",
+    "impact": "These findings, if validated, could enhance the accuracy and quality of 3D visualization techniques, but they are not yet peer-reviewed and should be treated with caution.",
+    "category": "Computer Vision",
+    "id": "ed7b64e891f72dece0ed",
+    "source": "arXiv Computer Vision",
+    "url": "https://arxiv.org/abs/2612.25372",
+    "date": "2026-12-17"
+  },
+  {
     "title": "New Insights into Multimodal Medical Decision-Making with System One Models",
     "summary": "A recent preprint on arXiv presents a study called Medical SysOne, which investigates the effectiveness of autoregressive versus non-autoregressive decision-making models in multimodal medical scenarios. The research highlights the trade-offs between efficiency and accuracy in medical reasoning tasks, suggesting that the optimal model design may vary by task and context. Authors recommend a tailored approach rather than a one-size-fits-all solution for medical decision-making.",
     "impact": "These findings may influence future developments in AI medical reasoning systems, emphasizing the need for nuanced model designs. However, since this is a preprint and not peer-reviewed, further validation is necessary before drawing definitive conclusions.",
