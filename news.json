@@ -1,5 +1,35 @@
 [
   {
+    "title": "New Insights on Concept Erasure in Machine Learning: A Focus on Sample Size and Sparse Autoencoders",
+    "summary": "A recent preprint explores the nuances of concept erasure in machine learning, highlighting how the method of evaluation affects perceptions of data leakage. Findings indicate that the performance of probes trained on the same data pool yields misleadingly low leakage values. Moreover, it demonstrates that sparse autoencoders can serve as effective label-efficient priors, especially when applied thoughtfully to sample sizes. Results reveal that linear erasure performance diminishes with sample size, emphasizing the importance of dataset selection in model training.",
+    "impact": "These findings underscore potential pitfalls in evaluating machine learning models, particularly in tasks involving data erasure. The research could inform practices in model development and bias mitigation; however, results require further validation in peer-reviewed studies to establish broader applicability.",
+    "category": "ML Bias and Debiasing",
+    "id": "ff86d116dcfc268d6d2c",
+    "source": "arXiv ML",
+    "url": "https://arxiv.org/abs/2612.27328",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "ToyBlocks Framework Enhances Robot Manipulation Experiments",
+    "summary": "The ToyBlocks simulation framework enables controlled experiments in robot manipulation, focusing on contact-rich tasks with semantically annotated blocks. This tool allows researchers to generate large-scale training data and test robot models under varying conditions without teleoperation. Preliminary studies indicate that improvements in training data can significantly impact robot performance, revealing challenges in generalization to different scenarios. All associated resources are made openly available.",
+    "impact": "While ToyBlocks presents promising methods for improving robot training and evaluation, these findings are preliminary and require peer validation. The implications for real-world applications remain uncertain until thorough testing is completed.",
+    "category": "Robotics",
+    "id": "ff11b03203b43ec7e3b2",
+    "source": "arXiv Robotics",
+    "url": "https://arxiv.org/abs/2612.27334",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Introducing CWAGraph: Enhancing Graph-Based RAG with Closed World Assumption",
+    "summary": "Researchers have proposed CWAGraph, a novel graph-based Retrieval-Augmented Generation (RAG) framework that incorporates a Closed World Assumption (CWA) layer to improve question answering (QA) on local completeness statements (LCSs). Unlike existing methods using the Open World Assumption, CWAGraph effectively identifies entity boundaries in closed corpora, significantly enhancing retrieval performance. Additionally, the authors have introduced a new QA benchmark, SetQA, comprising 493 instances to evaluate LCS resolution, demonstrating that CWAGraph outperforms current RAG baselines in tests.",
+    "impact": "While CWAGraph shows promise in improving QA systems, these findings are preliminary and not yet peer-reviewed, necessitating further validation in real-world applications.",
+    "category": "NLP",
+    "id": "fcb1463c712caa1448dd",
+    "source": "arXiv NLP",
+    "url": "https://arxiv.org/abs/2612.27273",
+    "date": "2026-12-18"
+  },
+  {
     "title": "New Neuromorphic Engine Promises Significant Energy Efficiency in Spiking Neural Networks",
     "summary": "A recent preprint presents a Timing-Encoded Power-of-Two Supervised Learning (TEP-SL) engine designed for spiking neural networks (SNNs). This innovation addresses energy inefficiencies in SNN training by replacing traditional weight-update mechanisms with an event-driven approach, significantly reducing power consumption during synaptic operations—up to 98.2% on FPGA and 84.3% on ASIC. The TEP-SL engine aims to merge inference and learning, achieving rapid latencies of approximately 55.6 microseconds in FPGA and 11.3 microseconds in ASIC configurations.",
     "impact": "The findings, while promising, remain unverified as they are from a preprint study. If validated, this engine could substantially advance the field of neural computation, but further peer review is needed to determine its broader applicability.",
