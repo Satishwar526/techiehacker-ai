@@ -1,5 +1,15 @@
 [
   {
+    "title": "FAA Whistleblower Highlights Concerns Over AI Integration in Air Traffic Control",
+    "summary": "A whistleblower from the Federal Aviation Administration has expressed worries regarding the implementation of an AI tool known as the SMART system. The controller reported that the rapid integration of this technology has left air traffic controllers feeling 'confused and frustrated', raising questions about the system's effectiveness and impact on safety operations.",
+    "impact": "The concerns raised by the whistleblower may indicate substantial operational risks within air traffic control. If accuracy and clarity in the integration of AI remain unresolved, it could affect air traffic safety and efficiency, although these claims are not fully verified.",
+    "category": "AI Safety in Transportation",
+    "id": "eea2e5520836a5ecc388",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "date": "2026-12-19"
+  },
+  {
     "title": "New Insights on Concept Erasure in Machine Learning: A Focus on Sample Size and Sparse Autoencoders",
     "summary": "A recent preprint explores the nuances of concept erasure in machine learning, highlighting how the method of evaluation affects perceptions of data leakage. Findings indicate that the performance of probes trained on the same data pool yields misleadingly low leakage values. Moreover, it demonstrates that sparse autoencoders can serve as effective label-efficient priors, especially when applied thoughtfully to sample sizes. Results reveal that linear erasure performance diminishes with sample size, emphasizing the importance of dataset selection in model training.",
     "impact": "These findings underscore potential pitfalls in evaluating machine learning models, particularly in tasks involving data erasure. The research could inform practices in model development and bias mitigation; however, results require further validation in peer-reviewed studies to establish broader applicability.",
@@ -57,6 +67,16 @@
     "id": "d19121d78f4ce34539e6",
     "source": "NVIDIA Developer",
     "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Amazon SageMaker Enhances AI Inference with Numeric Performance Targets",
+    "summary": "Amazon SageMaker has introduced a feature that allows users to set specific numeric performance targets for AI inference. Instead of merely optimizing for general goals like lower cost or latency, users can now define exact metrics for latency, throughput, or cost. The platform will provide ranked recommendations with clear indicators of whether the targets are met or not.",
+    "impact": "This development may enhance the precision with which developers can tune their machine learning applications, though its effectiveness will depend on how well the platform meets the set targets in practice.",
+    "category": "AI Development",
+    "id": "8d3771b92a34df7c27e7",
+    "source": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
     "date": "2026-12-18"
   },
   {
