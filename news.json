@@ -1,5 +1,35 @@
 [
   {
+    "title": "New Research Suggests Efficient Training Methods for Reasoning LLMs Under Time Constraints",
+    "summary": "A recent preprint study proposes a novel training approach for reasoning language models (LLMs), focusing on efficiency under time limitations. By grouping multiple questions into single prompts with a shared token budget, researchers claim to reduce token usage while maintaining accuracy. The experiment involved training on the new GSM8K-Quiz and Math-Quiz datasets, with findings indicating up to 50% fewer tokens used without loss in performance, suggesting that implicit time pressure can effectively enhance reasoning strategies in LLMs.",
+    "impact": "While the findings show promising results, caution is warranted as these are preprint conclusions that haven't undergone peer review. The implications for real-world applications remain to be fully evaluated.",
+    "category": "AI Training Efficiency",
+    "id": "fe374b38fa429f7eafd6",
+    "source": "arXiv NLP",
+    "url": "https://arxiv.org/abs/2612.29871",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Advancements in World Models: Post-Training Approach Outperforms Traditional Techniques",
+    "summary": "Recent preprint findings on arXiv present a novel approach to enhancing Joint Embedding Predictive Architecture World Models (JEPA WMs) for control tasks. The researchers propose a method for directly training WMs for planning by first learning environmental dynamics from offline data, followed by post-training for improved performance. Their results indicate significant increases in success rates across various simulated environments, suggesting the effectiveness of this approach over traditional hand-engineered modifications.",
+    "impact": "While these findings suggest promising advancements in control via post-training techniques, they remain unverified in peer-reviewed contexts. Caution is warranted until established methodologies confirm the reliability and applicability of the reported improvements.",
+    "category": "AI Control Systems",
+    "id": "fae973005237a667fa88",
+    "source": "arXiv ML",
+    "url": "https://arxiv.org/abs/2612.29520",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Introducing Failure-Guided Preference Supervision for Enhanced Text-to-Image Generation",
+    "summary": "A new framework, Failure-Guided Preference Supervision (F-GPS), aims to improve text-to-image (T2I) models by analyzing and utilizing their failures. This approach distills recurring errors into reusable visual programs, enhancing the model's ability to align with user preferences. Initial tests show improvements in performance for image composition and visual text rendering, potentially offering a step forward in T2I model reliability and user satisfaction.",
+    "impact": "The proposed F-GPS framework suggests a promising direction for refining T2I models, but its practical effectiveness remains to be fully validated outside of preprint findings. Subsequent studies will be crucial to confirm these results and explore real-world applications.",
+    "category": "AI Alignment",
+    "id": "f94c3c0e65efb8971545",
+    "source": "arXiv Computer Vision",
+    "url": "https://arxiv.org/abs/2612.29583",
+    "date": "2026-12-21"
+  },
+  {
     "title": "FAA Whistleblower Highlights Concerns Over AI Integration in Air Traffic Control",
     "summary": "A whistleblower from the Federal Aviation Administration has expressed worries regarding the implementation of an AI tool known as the SMART system. The controller reported that the rapid integration of this technology has left air traffic controllers feeling 'confused and frustrated', raising questions about the system's effectiveness and impact on safety operations.",
     "impact": "The concerns raised by the whistleblower may indicate substantial operational risks within air traffic control. If accuracy and clarity in the integration of AI remain unresolved, it could affect air traffic safety and efficiency, although these claims are not fully verified.",
