@@ -30,6 +30,36 @@
     "date": "2026-12-21"
   },
   {
+    "title": "Microsoft CEO Critiques AI Labs Over Cybersecurity Issues",
+    "summary": "Satya Nadella, CEO of Microsoft, has criticized AI labs for contributing to a cybersecurity crisis through their innovations and then profiting from the fallout. In a recent blog post, he expressed concern that these entities are generating problems while also monetizing the resulting demand for cybersecurity solutions.",
+    "impact": "Nadella's remarks may provoke discussion about the ethical responsibilities of AI developers, highlighting potential conflicts of interest in the tech industry. However, the full implications of his claims are yet to be fully understood.",
+    "category": "AI Ethics",
+    "id": "d6a857fefe9d04c76ddc",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Introducing Projection Healing: A Defensive Technique for Neural Networks in Space",
+    "summary": "Berkeley AI Research has unveiled a new approach called Projection Healing, aimed at enhancing the resilience of deep learning models deployed in high-radiation environments such as space. This technique addresses vulnerabilities caused by high-energy particles that can corrupt model weights in memory. By detecting and correcting errors in real-time, it reportedly achieves a twofold increase in model survivability under radiation stress, crucial for the performance of applications like spacecraft and particle detectors.",
+    "impact": "While the preliminary results seem promising, further validation through peer-reviewed studies is necessary to establish the effectiveness and reliability of Projection Healing for long-term deployment in extreme conditions.",
+    "category": "AI Safety",
+    "id": "b525f0f8cc38feb09e11",
+    "source": "Berkeley AI Research",
+    "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Enhancing LLM Accuracy with Expert Calibration in Amazon Bedrock",
+    "summary": "Amazon Bedrock introduces a methodology for calibrating large language model (LLM) evaluators alongside human expert ratings. By generating a calibration dataset from stored sessions and capturing subject matter expert (SME) benchmarks, this approach allows for consistent evaluation of LLM judges. The system aims to standardize measurement against expert standards for future improvements in AI models.",
+    "impact": "The proposed calibration method could enhance LLM reliability for assessments, although its effectiveness depends on the quality and representativeness of the generated dataset. Further validation is likely needed before broad implementation.",
+    "category": "AI Evaluation",
+    "id": "35b22862b4a6296debad",
+    "source": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "date": "2026-12-21"
+  },
+  {
     "title": "FAA Whistleblower Highlights Concerns Over AI Integration in Air Traffic Control",
     "summary": "A whistleblower from the Federal Aviation Administration has expressed worries regarding the implementation of an AI tool known as the SMART system. The controller reported that the rapid integration of this technology has left air traffic controllers feeling 'confused and frustrated', raising questions about the system's effectiveness and impact on safety operations.",
     "impact": "The concerns raised by the whistleblower may indicate substantial operational risks within air traffic control. If accuracy and clarity in the integration of AI remain unresolved, it could affect air traffic safety and efficiency, although these claims are not fully verified.",
