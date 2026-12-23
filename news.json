@@ -1,5 +1,35 @@
 [
   {
+    "title": "Machine Learning Techniques Improve Network Pricing Problem Solutions",
+    "summary": "A recent preprint explores a novel approach to the Network Pricing Problem (NPP) using graph neural networks (GNNs) to improve efficiency. By learning from previously solved instances, the model predicts toll vectors that significantly enhance revenue outcomes in large networks. Results show a 1.5% to 3.6% revenue improvement over traditional methods, particularly in larger, unseen network topologies. This approach leverages heuristic solutions, suggesting that simpler training data can yield better predictive performance than complex exact methods.",
+    "impact": "These findings suggest a promising direction for optimizing network pricing strategies in real-time applications. However, as this is preprint research, further validation through peer-reviewed studies is essential before drawing definitive conclusions.",
+    "category": "Machine Learning",
+    "id": "fd33ab19f90cc27e8158",
+    "source": "arXiv ML",
+    "url": "https://arxiv.org/abs/2612.35705",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "New Framework Enhances Function Calling Accuracy in Large Language Models",
+    "summary": "A recent preprint on arXiv introduces a two-stage framework called Tools Inside-Out (TIO) to improve function calling in large language models (LLMs). The study finds that post-training with supervised fine-tuning can enhance accuracy significantly, with experiments showing an increase from 62.6% to 75.0% in task performance for models like Llama-3.2-3B-Instruct. The method incorporates reasoning-based training and hard-negative refusals to refine tool use, addressing challenges in determining tool relevance.",
+    "impact": "While TIO shows promising improvements in function calling accuracy, further validation through peer review is necessary to confirm these findings and their applicability across various model architectures.",
+    "category": "AI Applications",
+    "id": "f9c97c9dd315a1f34404",
+    "source": "arXiv NLP",
+    "url": "https://arxiv.org/abs/2612.35696",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Study Reveals 'Pygmalion Problem' in Video Generation Models",
+    "summary": "A recent preprint study on arXiv investigates how video generation models, particularly in robotics and driving applications, struggle with distinguishing between real entities and their depictions. Findings indicate that models often animate representations of people and animals, with instances of motion in artificial depictions occurring nearly as frequently as in real ones. The study introduces Dual-Representation Anchoring (DRA), a method that significantly reduces incorrect animations of depicted objects.",
+    "impact": "The results suggest that current video generation models may misinterpret visual data, which could impact their reliability in real-world applications. However, as these findings are preliminary and not peer-reviewed, further validation is necessary.",
+    "category": "AI Video Generation",
+    "id": "efd608701420dc86b7db",
+    "source": "arXiv Computer Vision",
+    "url": "https://arxiv.org/abs/2612.35704",
+    "date": "2026-12-23"
+  },
+  {
     "title": "New Research Suggests Efficient Training Methods for Reasoning LLMs Under Time Constraints",
     "summary": "A recent preprint study proposes a novel training approach for reasoning language models (LLMs), focusing on efficiency under time limitations. By grouping multiple questions into single prompts with a shared token budget, researchers claim to reduce token usage while maintaining accuracy. The experiment involved training on the new GSM8K-Quiz and Math-Quiz datasets, with findings indicating up to 50% fewer tokens used without loss in performance, suggesting that implicit time pressure can effectively enhance reasoning strategies in LLMs.",
     "impact": "While the findings show promising results, caution is warranted as these are preprint conclusions that haven't undergone peer review. The implications for real-world applications remain to be fully evaluated.",
