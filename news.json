@@ -1,5 +1,35 @@
 [
   {
+    "title": "EvoFFT: Automated Design Space Exploration for Mixed-Precision FFT on RISC-V",
+    "summary": "Researchers have introduced EvoFFT, an automated framework for the design of mixed-precision Fast Fourier Transform (FFT) processors tailored for RISC-V systems. Utilizing the NSGA-II algorithm, EvoFFT automates the exploration of design trade-offs around precision, power, area, and latency. The framework integrates various tools for simulation and synthesis, reportedly improving efficiency in optimizing DSP architectures for edge computing.",
+    "impact": "The proposed framework could significantly enhance the design process in DSP applications, yet its real-world applicability and performance improvements require further validation beyond this preliminary study.",
+    "category": "AI Hardware Development",
+    "id": "ff09f4c2c4c9ccbf113b",
+    "source": "arXiv Neural Computing",
+    "url": "https://arxiv.org/abs/2612.38323",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "New Framework GENRE Enhances 6-DoF Grasp Quality Estimation in Robotics",
+    "summary": "A recent preprint presents GENRE, a novel framework aimed at improving 6-DoF grasp quality estimation in cluttered environments. The framework introduces GE-HGN, a generalist estimator leveraging equivariant heterogeneous graph networks. Initial results show significant performance boosts on benchmark datasets GraspNet-1Billion and EconomicGrasp, outperforming 18 existing methods. The findings suggest improved accuracy and generalization, particularly in zero-shot scenarios with unseen detectors.",
+    "impact": "These results, while promising, are preliminary and not yet peer-reviewed. However, if validated, they could lead to more reliable robotic grasping in cluttered settings, impacting various applications in automation and manufacturing.",
+    "category": "Robotics",
+    "id": "fbcef793bf7393e2f2d4",
+    "source": "arXiv Robotics",
+    "url": "https://arxiv.org/abs/2612.38039",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Introduction of OmniParseBench: A New Benchmark for Document Parsing Evaluation",
+    "summary": "Researchers present OmniParseBench (OPB v1.1), a comprehensive document parsing benchmark designed to improve consistency in scoring. Analyzing 54 systems, the study reveals significant discrepancies in current benchmarks, with OPB offering 57,697 tests across multiple languages and formats. The mechanism assesses parsing outputs more reliably by treating the scorer as an evaluative tool, addressing issues like error correction in reference answers and model variability.",
+    "impact": "The findings suggest that current benchmarking practices may be flawed, potentially leading to misinterpretations of parser effectiveness. If validated, OmniParseBench could standardize evaluations in document parsing, though the lack of peer review indicates preliminary conclusions.",
+    "category": "AI in Document Parsing",
+    "id": "fb952a3f5fd47ec7bd3f",
+    "source": "arXiv Computer Vision",
+    "url": "https://arxiv.org/abs/2612.37952",
+    "date": "2026-12-24"
+  },
+  {
     "title": "Machine Learning Techniques Improve Network Pricing Problem Solutions",
     "summary": "A recent preprint explores a novel approach to the Network Pricing Problem (NPP) using graph neural networks (GNNs) to improve efficiency. By learning from previously solved instances, the model predicts toll vectors that significantly enhance revenue outcomes in large networks. Results show a 1.5% to 3.6% revenue improvement over traditional methods, particularly in larger, unseen network topologies. This approach leverages heuristic solutions, suggesting that simpler training data can yield better predictive performance than complex exact methods.",
     "impact": "These findings suggest a promising direction for optimizing network pricing strategies in real-time applications. However, as this is preprint research, further validation through peer-reviewed studies is essential before drawing definitive conclusions.",
