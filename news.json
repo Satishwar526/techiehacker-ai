@@ -1,5 +1,35 @@
 [
   {
+    "title": "Innovative Surrogate Modeling for Electric Motor Design Using Cross-Conformal Gaussian Process Regression",
+    "summary": "A recent arXiv preprint introduces a novel approach that merges Gaussian process regression with cross-conformal prediction for enhanced reliability in electric motor design. This technique provides adaptive prediction intervals, ensuring reliable predictive uncertainty in data-driven models. The method demonstrates improved coverage and efficiency compared to traditional models, particularly in the design screening of traction motors, potentially minimizing errors associated with motor design decisions.",
+    "impact": "These findings indicate significant potential for improving the reliability of predictive modeling in electric motor design. However, as the results are from a preprint, further peer review and validation in practical applications are necessary to establish full credibility.",
+    "category": "Machine Learning",
+    "id": "f5367fd1510530aa3784",
+    "source": "arXiv Machine Learning Statistics",
+    "url": "https://arxiv.org/abs/2612.41079",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Exploring Neural Plasticity in Deep Learning",
+    "summary": "Recent findings on arXiv investigate the concept of neural plasticity within artificial neural networks. The study distinguishes between computational capability and accessibility, proposing that networks can perform tasks but struggle to modify learned data. It introduces a collision theorem to establish lower bounds on necessary adjustments for neural models, along with experimental results from MNIST and CIFAR-10 datasets, highlighting variances in label recognition and classification efficiency. These insights aim to enhance understanding in neural network adaptability and efficiency for new tasks.",
+    "impact": "These preprint findings suggest potential routes for improving neural network adaptability in dynamic tasks, although the lack of consistent results across different datasets raises questions about their applicability and necessitates further validation.",
+    "category": "Neural Plasticity",
+    "id": "f4dd6599115da79518a2",
+    "source": "arXiv Neural Computing",
+    "url": "https://arxiv.org/abs/2607.22748",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "New Framework Enhances Automated Red-Teaming for Language Model Safety",
+    "summary": "A recent preprint introduces the Policy-Driven Automated Red-Teaming Framework (PARF), aimed at improving the safety of large language models (LLMs). PARF organizes red-teaming into four stages and evaluates various methods, revealing that a single-turn strategy notably outperformed multi-turn approaches, achieving high attack success rates. The framework allows for systematic comparisons between different techniques based on consistent safety policies, highlighting significant variances in effectiveness across different models.",
+    "impact": "These findings underscore the importance of structured approaches in evaluating language model safety, but since the results are preliminary, further validation in peer-reviewed settings is needed to confirm reliability and broader applicability.",
+    "category": "AI Safety",
+    "id": "f4a325a1a09b48ea3d43",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.39937",
+    "date": "2026-12-25"
+  },
+  {
     "title": "EvoFFT: Automated Design Space Exploration for Mixed-Precision FFT on RISC-V",
     "summary": "Researchers have introduced EvoFFT, an automated framework for the design of mixed-precision Fast Fourier Transform (FFT) processors tailored for RISC-V systems. Utilizing the NSGA-II algorithm, EvoFFT automates the exploration of design trade-offs around precision, power, area, and latency. The framework integrates various tools for simulation and synthesis, reportedly improving efficiency in optimizing DSP architectures for edge computing.",
     "impact": "The proposed framework could significantly enhance the design process in DSP applications, yet its real-world applicability and performance improvements require further validation beyond this preliminary study.",
