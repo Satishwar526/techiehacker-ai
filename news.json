@@ -30,6 +30,16 @@
     "date": "2026-12-25"
   },
   {
+    "title": "AI Researchers Embrace 'Pace-Quitting' Amid Safety Concerns",
+    "summary": "In 2026, a new trend known as 'pace-quitting' emerged among AI researchers who are stepping back from the rapid pace of AI development. This shift is driven by concerns that advancements are surpassing current safety measures, prompting calls for regulatory frameworks to govern the industry. The implications of this trend could significantly influence the trajectory towards achieving superintelligence in the coming years.",
+    "impact": "The rise of pace-quitting may signal a growing recognition of the ethical and safety implications of AI development, potentially leading to stricter regulations. However, the long-term effects on innovation and progress in AI remain uncertain.",
+    "category": "AI Ethics",
+    "id": "fb66b7d2b18afd171836",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "2026-12-25"
+  },
+  {
     "title": "EvoFFT: Automated Design Space Exploration for Mixed-Precision FFT on RISC-V",
     "summary": "Researchers have introduced EvoFFT, an automated framework for the design of mixed-precision Fast Fourier Transform (FFT) processors tailored for RISC-V systems. Utilizing the NSGA-II algorithm, EvoFFT automates the exploration of design trade-offs around precision, power, area, and latency. The framework integrates various tools for simulation and synthesis, reportedly improving efficiency in optimizing DSP architectures for edge computing.",
     "impact": "The proposed framework could significantly enhance the design process in DSP applications, yet its real-world applicability and performance improvements require further validation beyond this preliminary study.",
@@ -57,6 +67,16 @@
     "id": "fb952a3f5fd47ec7bd3f",
     "source": "arXiv Computer Vision",
     "url": "https://arxiv.org/abs/2612.37952",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Amazon Bedrock AgentCore Enhances Security with Third-Party Guardrails",
+    "summary": "Amazon has introduced support for third-party guardrails in its Bedrock AgentCore, allowing users to implement security checks from existing providers. This enhancement enables better control over agent prompts, model responses, and interactions with tools, with final decisions being made outside the core agent's programming.",
+    "impact": "This advancement could improve the security of AI deployments, but its effectiveness will depend on the integration quality and reliability of the third-party security providers.",
+    "category": "AI Security",
+    "id": "99bfe6a1aca0fd4c5ac0",
+    "source": "AWS Machine Learning",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
     "date": "2026-12-24"
   },
   {
